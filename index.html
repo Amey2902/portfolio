@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        @page{
+            size: A4;
+            margin: 20mm;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: rgb(76, 76, 76);
+            color: #fff;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            background: rgb(58, 58, 58);
+        }
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        nav ul li a:hover {
+            color: #f4a261;
+           
+        }
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            color: #f4a261;
+        }
+        .detel {
+            text-align: center;
+            margin: 10% auto;
+            max-width: 800px;
+        }
+        .detel h1 {
+            font-size: 60px;
+            font-weight: 700;
+            color: #f4a261;
+        }
+        .detel a {
+            background-color: #f4a261;
+            color: #fff;
+            border-radius: 20px;
+            padding: 10px;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        .image {
+            display: flex;
+            justify-content: center;
+            height: auto;
+            width: auto;
+        }
+        .image img {
+            width: 300px;
+            height: 300px;
+            border-radius: 10px;
+            margin-top: 5px;
+        }
+        .about {
+            text-align: center;
+            margin: 50px auto;
+            max-width: 800px;
+        }
+        .about h2 {
+            font-size: 50px;
+            font-weight: 700;
+            color: #f4a261;
+        }
+       
+        .section-header {
+            font-size: 50px;
+            font-weight: 700;
+            color: #f4a261;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .card1, .card2 {
+            margin: 50px auto;
+            max-width: 1200px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 280px;
+            background-color: #404040;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 15px;
+        }
+        .card img {
+            width: 100%;
+            height: auto;
+        }
+        .card a {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: orange;
+            color: #141e30;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 10px;
+            text-decoration: none;
+        }
+        .card a:hover {
+            background-color: #e76f51;
+        }
+
+        .card3 {
+            width: 380px;
+            background-color: #404040;
+            border-radius: 8px;
+            box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 30px;
+        }
+
+        .card3 h3 {
+            font-size: 24px;
+            color: #f4a261;
+            margin-bottom: 20px;
+        }
+
+        .card3 a {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: orange;
+            color: #141e30;
+            border-radius: 4px;
+            font-weight: bold;
+            margin-top: 20px;
+            text-decoration: none;
+        }
+
+        .card3 a:hover {
+            background-color: #e76f51;
+        }
+        .contact-section {
+            text-align: center;
+            margin: 10% auto;
+            max-width: 800px;
+        }
+        .contact-section h2 {
+            font-size: 60px;
+            font-weight: 700;
+            color: #f4a261;
+        }
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .contact-info a {
+            color: #fff;
+            font-size: 24px;
+            text-decoration: none;
+        }
+        .contact-info img {
+            width: 50px;
+            height: 50px;
+            transition: transform 0.3s ease;
+        }
+        .contact-info img:hover {
+            transform: scale(1.1);
+        }
+        .email {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .email img {
+            width: 30px;
+            height: 30px;
+        }
+        .link {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+        .link img {
+            width: 30px;
+            height: 30px;
+        }
+         
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Amey's Portfolio</div>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="detel" id="Home">
+        <h1>I am Amey</h1>
+        <p>This is my official portfolio website showcasing my skills, experience, and passion for web development.</p>
+        <a href="#">DOWNLOAD CV</a>
+    </div>
+
+    <div class="image">
+        <img src="./886556_user_512x512.png" alt="Profile Image">
+    </div>
+    
+    <div class="about" id="about">
+        <h2>About Me</h2>
+        <p>Hello! My name is Amey. I am learning web and blockchain development and love building websites and exploring new technology.</p>
+        <ul>
+            <li><strong>Name:</strong> Amey</li>
+            <li><strong>Education:</strong> Completed schooling at Loyola High School and Jr. College at NCL.</li>
+            <li><strong>Profession:</strong> Web Developer/Blockchain Developer</li>
+            <li><strong>Experience:</strong> Fresher, still learning Web Development</li>
+            <li><strong>Hobbies:</strong> Cricket, gaming, and exploring new tech trends</li>
+        </ul>
+    </div>
+
+    <div id="skills">
+        <div class="section-header">My Skills</div>
+        <div class="card1">
+            <div class="card">
+                <img src="./html.webp" alt="HTML">
+                <h3>HTML</h3>
+                <p>The foundation of web pages. Skeleton of the website.</p>
+                <a href="#">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./CSS-Logo-2011.png" alt="CSS">
+                <h3>CSS</h3>
+                <p>Used for designing and styling web pages, including layout, colors, fonts, and responsiveness.</p>
+                <a href="#">Read More</a>
+            </div>
+            <div class="card">
+                <img src="JavaScript-Logo.png" alt="JavaScript">
+                <h3>JavaScript</h3>
+                <p>Makes web pages interactive, adds dynamic content, animations, and API integration.</p>
+                <a href="#">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./react.png" alt="react">
+                <h3>React.JS</h3>
+                <p>A versatile JavaScript library used for building interactive web user interfaces.</p>
+                <a href="#">Read More</a>
+            </div>
+            <div class="card">
+                <img src="./solidity.jpg" alt="solidity">
+                <h3>Solidity</h3>
+                <p>Smart-contract programming language used to build decentralized applications on Ethereum.</p>
+                <a href="#">Read More</a>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="projects">
+        <div class="section-header">My Projects</div>
+        <div class="card2">
+            <div class="card3">
+                <h3>My Vibes</h3>
+                <a href="../web devp/2.1 Heading Element/index.html">Click here</a>
+            </div>
+            <div class="card3">
+                <h3>Birthday Invitation</h3>
+                <a href="../web devp/3.4+Birthday+Invite+Project/3.4 Birthday Invite Project/solution.html">Click here</a>
+            </div>
+        </div>
+    </div>
+
+    <div>
+        <div class="contact-section" id="contact">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <a href="https://github.com/Amey2902"  target="_blank">
+                    <img src="GitHub-Logo.wine.svg" alt="GitHub">
+                </a>
+                <div class="link"></div>
+                <a href="https://www.linkedin.com/in/Amey/" target="_blank">
+                    <img src="link.png" alt="LinkedIn">
+                </a>
+                <div class="email">
+                    <a href="mailto:amey020607@gmail.com">
+                        <img src="email.jpg" alt="Email">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
